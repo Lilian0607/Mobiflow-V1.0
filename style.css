@@ -1,0 +1,171 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090D18;
+  color: #F5F7FA;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 30px 15px;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg,#00E676,#00C853);
+  color: #07150E;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  font-weight: 900;
+  border-radius: 12px;
+}
+
+.header h2 {
+  font-size: 23px;
+  letter-spacing: 1px;
+}
+
+.header h2 span {
+  color: #00E676;
+}
+
+main {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px 18px;
+}
+
+.download-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 35px 25px;
+  text-align: center;
+  background: #121724;
+  border: 1px solid #272E40;
+  border-radius: 22px;
+  box-shadow: 0 20px 70px #0008;
+}
+
+.app-logo {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 25px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg,#00E676,#00C853);
+  color: #07150E;
+  border-radius: 20px;
+  font-size: 45px;
+  font-weight: 900;
+  box-shadow: 0 0 35px #00E67630;
+}
+
+.label {
+  color: #00E676;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: 29px;
+  margin: 17px 0;
+}
+
+h1 span {
+  color: #00E676;
+}
+
+.description {
+  color: #8E99AD;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 27px;
+}
+
+.app-info {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  background: #090D18;
+  border: 1px solid #272E40;
+  border-radius: 12px;
+  padding: 17px 5px;
+  margin-bottom: 25px;
+}
+
+.app-info div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.app-info small {
+  font-size: 9px;
+  color: #8E99AD;
+}
+
+.app-info strong {
+  font-size: 12px;
+}
+
+.download-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 18px 12px;
+  width: 100%;
+  border-radius: 12px;
+  background: linear-gradient(100deg,#00E676,#00C853);
+  color: #06140D;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  transition: .2s;
+}
+
+.download-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px #00E67635;
+}
+
+.download-btn span {
+  font-size: 23px;
+}
+
+.security {
+  color: #8E99AD;
+  font-size: 10px;
+  margin-top: 18px;
+}
+
+footer {
+  text-align: center;
+  color: #68758B;
+  font-size: 11px;
+  padding: 20px;
+}
+
+@media(max-width:380px) {
+  h1 {
+    font-size: 24px;
+  }
+
+  .download-card {
+    padding: 28px 16px;
+  }
+}
